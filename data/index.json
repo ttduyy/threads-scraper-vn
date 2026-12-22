@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T16:18:49.260Z",
+  "generatedAt": "2026-12-22T21:44:05.827Z",
   "categories": [
     {
       "preset": "Trending Now",
       "path": "data/trending/threads_now.json",
       "total": 0,
-      "fetchedAt": "2026-12-22T16:18:49.259Z"
+      "fetchedAt": "2026-12-22T21:44:05.827Z"
     }
   ]
 }
